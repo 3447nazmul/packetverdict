@@ -2,7 +2,7 @@
 
 ![packetverdict demo](examples/demo.png)
 
-Topology in, exact subnet math, issues and ping path out. One tiny pure-Rust binary (437 KB, zero crates,
+Topology in, exact subnet math, issues and ping path out. One tiny pure-Rust binary (447 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
